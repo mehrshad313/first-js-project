@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Color Flipper</title>
+    <style>
+#green{
+    background-color: green;
+}
+#red{
+    background-color: red;
+}
+#blue{
+    background-color: blue;
+}
+button{
+    border-radius: 5px;
+    width: 140px;
+    height: 60px;
+    margin: 5px;
+}
+.btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+    </style>
+</head>
+
+<body>
+    <h3 style="text-align: center; font-size: 30px;">Color Flipper</h3>
+    <div class="btn"> <button  id="green" onclick="setColor('green')">Green</button>
+    <button id="red" onclick="setColor('red')">Red</button>
+    <button id="blue" onclick="setColor('blue')">Blue</button>
+    <button onclick="randomColor()">Random</button></div>
+   
+    <script src="index.js"></script>
+</body>
+
+</html>
